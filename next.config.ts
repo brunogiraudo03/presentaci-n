@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    domains: [],
+    unoptimized: false,
+  },
+  // Optimizaciones para producción
+  compress: true,
 };
 
 export default nextConfig;
