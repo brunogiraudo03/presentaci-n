@@ -93,6 +93,7 @@ export default function About() {
                 src="/bruno.png"
                 alt="Bruno Giraudo"
                 fill
+                sizes="(max-width: 900px) 0px, 360px"
                 style={{ objectFit: 'cover', objectPosition: 'top' }}
               />
             </div>

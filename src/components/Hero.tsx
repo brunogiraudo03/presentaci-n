@@ -334,8 +334,10 @@ export default function Hero() {
                 src="/bruno.png"
                 alt="Bruno Giraudo - Full Stack Developer"
                 fill
+                sizes="(max-width: 900px) 0px, 280px"
                 style={{ objectFit: 'cover', objectPosition: 'top center' }}
                 priority
+                loading="eager"
               />
             </div>
 

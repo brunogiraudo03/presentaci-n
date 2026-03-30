@@ -52,7 +52,11 @@ export default function ParticlesBackground() {
             straight: false,
           },
           number: {
-            density: { enable: true, area: 1000 },
+            density: {
+              enable: true,
+              width: 1920,
+              height: 1080,
+            },
             value: 60,
           },
           opacity: {

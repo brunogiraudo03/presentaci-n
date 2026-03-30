@@ -1,36 +1,94 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Bruno Giraudo — Portfolio Personal
 
-## Getting Started
+<div align="center">
+  <img src="public/bruno.png" alt="Bruno Giraudo" width="150" style="border-radius: 50%"/>
+  
+  <h3>Junior Full Stack Developer | Córdoba, Argentina 📍</h3>
 
-First, run the development server:
+  <a href="https://www.linkedin.com/in/bruno-giraudo-981332324/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/brunogiraudo03">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:brunousain03@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.instagram.com/bruno_giraudo_/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+</div>
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## ✨ Acerca del proyecto
+
+Portfolio profesional construido con **Next.js 16**, **Framer Motion** y un diseño dark premium con efectos de glassmorphism. Diseñado para sorprender a recruiters y clientes con animaciones fluidas y una presentación moderna.
+
+## 🛠️ Stack del Portfolio
+
+| Tecnología | Uso |
+|---|---|
+| **Next.js 16** | Framework (App Router) |
+| **Framer Motion** | Animaciones y transiciones |
+| **TypeScript** | Tipado estático |
+| **react-type-animation** | Efecto typewriter en el hero |
+| **@tsparticles/react** | Partículas de fondo animadas |
+| **react-intersection-observer** | Animaciones al hacer scroll |
+| **CSS Vanilla** + Variables | Design system propio |
+
+## 📂 Estructura
+
+```
+src/
+├── app/
+│   ├── layout.tsx        → Layout raíz con SEO metadata
+│   ├── page.tsx          → Página principal
+│   └── globals.css       → Design system global
+└── components/
+    ├── Navbar.tsx         → Navegación con scroll effects
+    ├── Hero.tsx           → Sección de inicio con typewriter
+    ├── About.tsx          → Sección sobre mí
+    ├── Skills.tsx         → Stack con barras de progreso animadas
+    ├── Experience.tsx     → Timeline de experiencia
+    ├── Contact.tsx        → Formulario de contacto
+    ├── Footer.tsx         → Pie de página
+    └── ParticlesBackground.tsx → Fondo con partículas animadas
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Correr en local
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+# Clonar el repositorio
+git clone https://github.com/brunogiraudo03/presentaci-n.git
+cd presentaci-n
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+# Instalar dependencias
+npm install
 
-## Learn More
+# Iniciar el servidor de desarrollo
+npm run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+Abrí [http://localhost:3000](http://localhost:3000) en tu navegador.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📦 Build para producción
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run build
+npm start
+```
 
-## Deploy on Vercel
+## 🌐 Deploy en Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+El proyecto está optimizado para Vercel. Para deployar:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Conectá el repositorio en [vercel.com](https://vercel.com)
+2. Vercel detecta Next.js automáticamente
+3. Click en **Deploy** — sin configuración extra necesaria
+
+---
+
+<div align="center">
+  <p>Hecho con ❤️ en Córdoba, Argentina</p>
+</div>
